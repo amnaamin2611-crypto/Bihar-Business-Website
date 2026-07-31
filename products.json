@@ -10,5 +10,9 @@
 {
 "name":"Silk Saree",
 "price":2500
-}
+},
+{
+"name":"Shahi Litchi",
+"price":"150 per kg"
+}  
 ]
